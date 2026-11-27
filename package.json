@@ -1,0 +1,14 @@
+{
+  "name": "pantanal-supermercado",
+  "version": "0.0.0",
+  "private": true,
+  "description": "E-commerce Pantanal Supermercado — ambiente de desenvolvimento",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test:e2e": "playwright test --trace off",
+    "skills:check": "node scripts/validate-skills.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0"
+  }
+}
