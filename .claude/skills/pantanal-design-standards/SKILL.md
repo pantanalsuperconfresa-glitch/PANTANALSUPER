@@ -12,7 +12,8 @@ description: Padrão visual obrigatório do Pantanal Supermercado — direção 
 1. `ui-ux-pro-max` — consultar paleta/tipografia/regras UX (`python3 .claude/skills/ui-ux-pro-max/scripts/search.py "grocery supermarket ecommerce" --design-system`).
 2. `frontend-design` — direção estética e decisões intencionais.
 3. `design-system` — arquitetura de tokens (primitivo → semântico → componente).
-4. **Esta skill** — regras específicas do projeto (prevalecem em conflito).
+4. **Esta skill** + `/DESIGN.md` (tokens verde/laranja/branco, tipografia, componentes) — regras específicas do projeto (prevalecem em conflito).
+   `direcao-de-arte` entra antes de `ui-ux-pro-max` para direção, `lint.mjs` e `inspect.mjs`; suas regras de casa cedem a esta skill e ao `DESIGN.md`.
 5. `web-design-guidelines` — auditoria final do código.
 
 ## Diretrizes visuais

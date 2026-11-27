@@ -19,3 +19,12 @@ supabase/.temp/
 .env.*
 !.env.example
 .claude/settings.local.json
+
+# Profitize Build — conteúdo licenciado sem licença própria (repo público: não publicar).
+# Reinstalação: ver .claude/skills/README.md, seção "Profitize Build".
+.claude/skills/backend/
+.claude/skills/banco-de-dados/
+.claude/skills/seo-google/
+.claude/profitize/
+# Artefatos de trabalho da skill direcao-de-arte
+.taste-skill/
