@@ -1,0 +1,348 @@
+{
+ "version": "1.0.0",
+ "segment": "supermercado",
+ "status": "PLANEJADO — nada desenvolvido nesta etapa",
+ "principles_from_references": [
+  "Os melhores resultados usam UM herói: produto, número ou fotografia. Nunca os três disputando espaço.",
+  "Números como protagonistas (% e parcelas) entregam hierarquia mais forte que títulos 3D.",
+  "Módulos idênticos e repetíveis (caixote, card de corte) aumentam a percepção de organização e são ideais para automação.",
+  "Fotografia real com luz coerente supera qualquer efeito gráfico.",
+  "O padrão dominante do Designi para supermercados é o título 3D inflado com moedas e %; ele é popular, mas não é o diferencial. A biblioteca PANDA substitui o 3D por lockups tipográficos planos com profundidade sutil."
+ ],
+ "elements": [
+  {
+   "id": "PRC-01",
+   "name": "Sistema de etiqueta de preço — tipográfica",
+   "type": "price_tag",
+   "psd_layer": "PRODUCT_PRICE_NN",
+   "description": "Preço sem caixa: R$ 40%, inteiro 100%, centavos 50% sobrescritos e unidade abaixo.",
+   "spec": "Variantes claro/escuro; alinhamento à esquerda e ao centro; suporta 4–5 dígitos.",
+   "inspired_by_principles_of": [
+    "REF-SUP-005",
+    "REF-SUP-008"
+   ],
+   "priority": "P1",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência."
+  },
+  {
+   "id": "PRC-02",
+   "name": "Etiqueta de preço — caixa sólida",
+   "type": "price_tag",
+   "psd_layer": "PRICE_BADGE_NN",
+   "description": "Caixa de raio 8–16px com nome do produto acima e preço.",
+   "spec": "Cores de acento por categoria; contraste ≥ 7:1.",
+   "inspired_by_principles_of": [
+    "REF-SUP-007",
+    "REF-SUP-009"
+   ],
+   "priority": "P1",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência."
+  },
+  {
+   "id": "PRC-03",
+   "name": "Barra de etiqueta nome + preço/kg",
+   "type": "price_tag",
+   "psd_layer": "PRODUCT_TEXT_NN + PRODUCT_PRICE_NN",
+   "description": "Barra horizontal sob o produto: nome à esquerda, preço/unidade à direita.",
+   "spec": "Altura fixa de 64px a 1080w; texto ≥ 22px.",
+   "inspired_by_principles_of": [
+    "REF-SUP-003",
+    "REF-SUP-004"
+   ],
+   "priority": "P1",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência."
+  },
+  {
+   "id": "PRC-04",
+   "name": "Bloco número-herói duplo",
+   "type": "price_tag",
+   "psd_layer": "OFFER_STAT_01/02",
+   "description": "Dois números grandes lado a lado (% OFF e parcelas) com legenda curta.",
+   "spec": "Só com dados reais informados; parcelamento obedece QC_INSTALLMENT_DISCLOSURE.",
+   "inspired_by_principles_of": [
+    "REF-SUP-002"
+   ],
+   "priority": "P1",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência."
+  },
+  {
+   "id": "MOD-01",
+   "name": "Módulo caixote de hortifrúti",
+   "type": "product_module",
+   "psd_layer": "PRODUCT_NN",
+   "description": "Contêiner de caixote para fotos de hortifrúti em escala uniforme.",
+   "spec": "Ilustração/foto própria do caixote vazio (madeira clara) + máscara para o produto do cliente.",
+   "inspired_by_principles_of": [
+    "REF-SUP-003",
+    "REF-SUP-010"
+   ],
+   "priority": "P1",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência."
+  },
+  {
+   "id": "MOD-02",
+   "name": "Card de corte (açougue)",
+   "type": "product_module",
+   "psd_layer": "PRODUCT_NN",
+   "description": "Card escuro com borda de acento de 2px, foto recortada e linha de preço/kg.",
+   "spec": "Grade 2×2, 3×2 e 3×3.",
+   "inspired_by_principles_of": [
+    "REF-SUP-004"
+   ],
+   "priority": "P1",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência."
+  },
+  {
+   "id": "MOD-03",
+   "name": "Base de produto — tábua/prato",
+   "type": "product_base",
+   "psd_layer": "PRODUCT_BASE_NN",
+   "description": "Bases fotográficas próprias (tábua redonda, tábua retangular, prato branco) para apoiar o herói.",
+   "spec": "Fotografar com luz lateral 45°, fundo neutro, PNG com sombra separada.",
+   "inspired_by_principles_of": [
+    "REF-SUP-001",
+    "REF-SUP-008"
+   ],
+   "priority": "P2",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência."
+  },
+  {
+   "id": "HDR-01",
+   "name": "Lockups de campanha planos",
+   "type": "campaign_lockup",
+   "psd_layer": "HEADLINE",
+   "description": "Títulos tipográficos para Black Friday, Fecha Mês, Oferta Relâmpago, Dia de Feira e Semana do Açougue, sem 3D inflado.",
+   "spec": "Máx. 2 famílias; profundidade só por sombra curta ou duplo traço; variável de mês/data.",
+   "inspired_by_principles_of": [
+    "REF-SUP-002",
+    "REF-SUP-012",
+    "REF-SUP-013"
+   ],
+   "priority": "P1",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência.",
+   "avoid": "Moedas, cifrões flutuantes, cadeados, metal cromado, fogo."
+  },
+  {
+   "id": "HDR-02",
+   "name": "Palavra-fundo tipográfica",
+   "type": "background_type",
+   "psd_layer": "BACKGROUND_WORD",
+   "description": "Palavra gigante da categoria cortada pelas bordas, atrás do herói.",
+   "spec": "Opacidade 100% em fundo claro ou 8–12% em fundo escuro; vinculada à categoria.",
+   "inspired_by_principles_of": [
+    "REF-SUP-001"
+   ],
+   "priority": "P2",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência."
+  },
+  {
+   "id": "SEL-01",
+   "name": "Selos promocionais planos",
+   "type": "seal",
+   "psd_layer": "SEAL_NN",
+   "description": "Selos circulares e de etiqueta: % OFF, Só hoje, Leve X Pague Y, Novidade, Frete grátis.",
+   "spec": "Vetoriais, 1 cor de acento + branco; texto editável; máx. 1 selo por peça.",
+   "inspired_by_principles_of": [
+    "REF-SUP-013",
+    "REF-SUP-007"
+   ],
+   "priority": "P2",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência.",
+   "avoid": "Selos 3D com brilho, raios e explosões."
+  },
+  {
+   "id": "SEL-02",
+   "name": "Faixa diagonal de data",
+   "type": "seal",
+   "psd_layer": "VALIDITY_RIBBON",
+   "description": "Faixa inclinada (6–10°) com data/período da campanha.",
+   "spec": "Texto vinculado a validity/event_date.",
+   "inspired_by_principles_of": [
+    "REF-SUP-015"
+   ],
+   "priority": "P2",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência."
+  },
+  {
+   "id": "ICN-01",
+   "name": "Set de ícones lineares",
+   "type": "icon_set",
+   "psd_layer": "BULLET_ICON_NN / INFO_ICON_NN",
+   "description": "Localização, WhatsApp, relógio, entrega, cartão/Pix, QR, carrinho, balança (kg).",
+   "spec": "Traço 2px a 24px, cantos arredondados, um único estilo.",
+   "inspired_by_principles_of": [
+    "REF-SUP-014",
+    "REF-SUP-001"
+   ],
+   "priority": "P1",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência."
+  },
+  {
+   "id": "FTR-01",
+   "name": "Rodapé de contatos",
+   "type": "footer",
+   "psd_layer": "70_INFO",
+   "description": "Faixa com logo + endereço + WhatsApp + horário em 3 colunas, versões clara e escura.",
+   "spec": "Altura 120–160px a 1080w; texto ≥ 22px.",
+   "inspired_by_principles_of": [
+    "REF-SUP-001",
+    "REF-SUP-002",
+    "REF-SUP-014"
+   ],
+   "priority": "P1",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência."
+  },
+  {
+   "id": "CTA-01",
+   "name": "Botão-pílula CTA",
+   "type": "cta",
+   "psd_layer": "CTA_BUTTON + CTA",
+   "description": "Botão sólido arredondado com ícone opcional à direita.",
+   "spec": "Altura ≥ 88px a 1080w; verbo no imperativo.",
+   "inspired_by_principles_of": [
+    "REF-SUP-001",
+    "REF-SUP-012"
+   ],
+   "priority": "P1",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência."
+  },
+  {
+   "id": "BKG-01",
+   "name": "Fundos de categoria",
+   "type": "background",
+   "psd_layer": "BACKGROUND",
+   "description": "Fundos lisos e texturas próprias: verde hortifrúti, vermelho açougue, preto Black Friday, creme institucional, amarelo fechamento.",
+   "spec": "Tokens de cor por categoria sobrescritos pela marca; texturas fotográficas próprias (madeira, kraft, concreto) a 4–15%.",
+   "inspired_by_principles_of": [
+    "REF-SUP-003",
+    "REF-SUP-004",
+    "REF-SUP-001"
+   ],
+   "priority": "P1",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência."
+  },
+  {
+   "id": "BKG-02",
+   "name": "Textura de ícones em baixo contraste",
+   "type": "background_texture",
+   "psd_layer": "BACKGROUND_TEXTURE",
+   "description": "Padrão de ícones lineares (carrinho, sacola, etiqueta) a 4–6% de contraste.",
+   "spec": "Usar apenas em fundos escuros de campanha.",
+   "inspired_by_principles_of": [
+    "REF-SUP-002",
+    "REF-SUP-005"
+   ],
+   "priority": "P3",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência."
+  },
+  {
+   "id": "BKG-03",
+   "name": "Vinheta de legibilidade",
+   "type": "overlay",
+   "psd_layer": "BACKGROUND_OVERLAY",
+   "description": "Vinheta/gradiente monocromático para texto sobre foto.",
+   "spec": "Opacidade ≤ 40%; direção conforme a coluna de texto.",
+   "inspired_by_principles_of": [
+    "REF-SUP-006"
+   ],
+   "priority": "P2",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência."
+  },
+  {
+   "id": "SHD-01",
+   "name": "Presets de sombra de contato",
+   "type": "layer_style",
+   "psd_layer": "PRODUCT_SHADOW_NN",
+   "description": "3 presets (embalagem, tábua, caixote) com direção de luz a 45°.",
+   "spec": "Opacidade 20–35%; blur proporcional à altura do objeto.",
+   "inspired_by_principles_of": [
+    "REF-SUP-003",
+    "REF-SUP-005"
+   ],
+   "priority": "P1",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência."
+  },
+  {
+   "id": "GRD-01",
+   "name": "Presets de tratamento de cor",
+   "type": "color_grading",
+   "psd_layer": "adjustment layers",
+   "description": "Presets: carnes (quente controlado), hortifrúti (natural), Black Friday (alto contraste), institucional (neutro).",
+   "spec": "Curvas e balanço de branco; sem saturação artificial.",
+   "inspired_by_principles_of": [
+    "REF-SUP-006",
+    "REF-SUP-011"
+   ],
+   "priority": "P2",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência."
+  },
+  {
+   "id": "LAY-01",
+   "name": "Layout split foto + coluna tipográfica",
+   "type": "layout",
+   "psd_layer": "SPLIT_FEATURE",
+   "description": "Foto ambiente em sangria com coluna de headline condensada.",
+   "spec": "Já previsto no arquétipo SPLIT_FEATURE; ajustar proporções com base na referência.",
+   "inspired_by_principles_of": [
+    "REF-SUP-006",
+    "REF-SUP-012"
+   ],
+   "priority": "P1",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência."
+  },
+  {
+   "id": "LAY-02",
+   "name": "Layout institucional 'Onde estamos'",
+   "type": "layout",
+   "psd_layer": "SERVICE_TRUST (variação)",
+   "description": "Pergunta-título, caixa de endereço e horário.",
+   "spec": "100% orientado a dados.",
+   "inspired_by_principles_of": [
+    "REF-SUP-014"
+   ],
+   "priority": "P2",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência."
+  },
+  {
+   "id": "TYP-01",
+   "name": "Par tipográfico de supermercado",
+   "type": "typography",
+   "psd_layer": "—",
+   "description": "Display condensada (ex.: Archivo Narrow/Barlow Condensed/Anton, licenças OFL) + sans de texto (Inter).",
+   "spec": "Validar licenças OFL antes de incorporar.",
+   "inspired_by_principles_of": [
+    "REF-SUP-001",
+    "REF-SUP-006"
+   ],
+   "priority": "P1",
+   "status": "A_DESENVOLVER",
+   "originality_rule": "Desenho próprio; não reproduzir forma, tipografia, cor ou composição específica da referência."
+  }
+ ],
+ "next_steps": [
+  "Aprovação das referências pelo diretor criativo.",
+  "Desenvolvimento dos elementos P1 em PSD/SVG próprios (etapa futura).",
+  "Atualizar TEMPLATE_CATALOG.json do segmento supermercado com base nas referências aprovadas."
+ ]
+}
