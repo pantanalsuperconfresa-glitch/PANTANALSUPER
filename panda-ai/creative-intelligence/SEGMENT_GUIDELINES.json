@@ -1,0 +1,532 @@
+{
+ "version": "1.0.0",
+ "palette_policy": "A paleta da marca do cliente sempre prevalece. Os papéis abaixo orientam a distribuição (60/30/10) e servem de fallback quando a marca não define a cor do papel. Valores hex são sugestões neutras, não identidade.",
+ "typography_policy": "Máx. 2 famílias. Preferir fontes da marca; fallback apenas com fontes livres (SIL OFL/Apache) do Google Fonts.",
+ "segments": {
+  "supermercado": {
+   "positioning": "Preço justo, frescor e conveniência local.",
+   "tone_of_voice": "Direto, próximo, sem exageros.",
+   "palette_roles": {
+    "dominant": "cor primária da marca (60%)",
+    "support": "neutro claro #F6F4EF / branco (30%)",
+    "accent_price": "amarelo #FFD400 ou vermelho #D7261E para selo de preço (10%)",
+    "text": "#151515"
+   },
+   "typography": {
+    "display": "Archivo (Black/ExtraBold, condensado 'Archivo Narrow' para preços)",
+    "text": "Inter",
+    "alt": "Barlow Condensed + Barlow"
+   },
+   "photography": "Produto real em fundo neutro ou recortado; hortifrúti e carnes em close com textura e umidade natural; embalagens frontais, rótulo legível.",
+   "lighting": "Luz difusa de softbox lateral 45°, temperatura 5000–5600K, sombras suaves; carnes com luz levemente quente (4500K) sem saturar o vermelho.",
+   "image_treatment": "Correção de cor fiel; nitidez moderada; sem saturação artificial em hortifrúti; sombras de contato padronizadas em toda a grade.",
+   "price_style": "Selo sólido (retângulo ou etiqueta) com R$ pequeno, inteiro grande e centavos sobrescritos; preço antigo riscado discreto.",
+   "conversion_triggers": [
+    "Validade curta explícita",
+    "Unidade clara (kg/un)",
+    "Preço como protagonista",
+    "Pedido por WhatsApp/entrega"
+   ],
+   "do": [
+    "Grade limpa e uniforme",
+    "Categoria por cor discreta (hortifrúti, açougue, bebidas)",
+    "Cabeçalho idêntico em toda a série semanal"
+   ],
+   "dont": [
+    "Explosões/estrelas de preço múltiplas",
+    "Fundos com fotos de outros produtos",
+    "Mais de 9 itens por arte",
+    "Fotos de banco simulando o produto do cliente"
+   ],
+   "compliance": [
+    "CDC art. 31 e 37",
+    "Lei 10.962/2004 / Decreto 5.903/2006 (preço)",
+    "Lei 9.294/1996 + CONAR (bebidas alcoólicas)"
+   ],
+   "required_qc": [
+    "QC_VALIDITY_PRESENT",
+    "QC_PRICE_FORMAT",
+    "QC_ALCOHOL_WARNING"
+   ],
+   "templates": [
+    "SUP_01",
+    "SUP_02",
+    "SUP_03"
+   ]
+  },
+  "hamburgueria": {
+   "positioning": "Desejo, artesanal, intensidade de sabor.",
+   "tone_of_voice": "Confiante, jovem, provocativo com moderação.",
+   "palette_roles": {
+    "dominant": "preto/carvão #141210 ou cor da marca",
+    "support": "kraft/creme #EFE6D8",
+    "accent_price": "laranja/mostarda #F2A007",
+    "text": "#FFFFFF sobre escuro"
+   },
+   "typography": {
+    "display": "Bebas Neue ou Anton (caixa alta)",
+    "text": "DM Sans",
+    "alt": "Oswald + Inter"
+   },
+   "photography": "Lanche real montado na hora, ângulo 3/4 baixo ou lateral mostrando camadas; queijo derretendo e brilho natural; fundo escuro texturizado (madeira, pedra, papel kraft).",
+   "lighting": "Luz principal lateral dura + contra-luz (rim light) para recorte e brilho; preenchimento mínimo; clima low-key.",
+   "image_treatment": "Contraste alto, pretos profundos, realce local de textura (crosta, gergelim); vapor só se real.",
+   "price_style": "Preço em bloco sólido ou tipográfico direto, alinhado ao pé do lanche; combos com um único preço.",
+   "conversion_triggers": [
+    "Apetite appeal",
+    "Combo/ticket médio",
+    "Delivery em 1 toque",
+    "Edição limitada (só se real)"
+   ],
+   "do": [
+    "Produto ocupando ≥ 55% da arte",
+    "Fundo escuro com textura real",
+    "Tipografia condensada forte"
+   ],
+   "dont": [
+    "Lanche de banco de imagens",
+    "Fogo/chamas falsas",
+    "Texto sobre o lanche",
+    "Brilho plástico excessivo"
+   ],
+   "compliance": [
+    "CDC art. 37",
+    "Lei 9.294/1996 se houver chope/cerveja"
+   ],
+   "required_qc": [
+    "QC_ASSET_INTEGRITY",
+    "QC_ALCOHOL_WARNING"
+   ],
+   "templates": [
+    "HMB_01",
+    "HMB_02",
+    "HMB_03"
+   ]
+  },
+  "churrascaria": {
+   "positioning": "Tradição, fartura, ocasião em família.",
+   "tone_of_voice": "Acolhedor, tradicional, premium sem ostentação.",
+   "palette_roles": {
+    "dominant": "vinho/bordô #5A1A1A ou cor da marca",
+    "support": "creme #F3EBDD / madeira",
+    "accent_price": "dourado fosco #C8A15A (sem gradiente metálico)",
+    "text": "#1B1411 / #FFFFFF"
+   },
+   "typography": {
+    "display": "DM Serif Display ou Playfair Display",
+    "text": "Lato",
+    "alt": "Fraunces + Work Sans"
+   },
+   "photography": "Cortes reais no espeto/tábua, salão real, brasa real; ponto da carne visível; mesa posta com pessoas autorizadas.",
+   "lighting": "Luz quente 3200–4000K, lateral, sombras ricas; brasa como luz prática; evitar flash direto.",
+   "image_treatment": "Tons quentes controlados, preservar cor real da carne (sem vermelho saturado), grão fotográfico leve opcional.",
+   "price_style": "Preço por pessoa em bloco elegante; condições (dia/horário/bebidas) em linha abaixo.",
+   "conversion_triggers": [
+    "Ocasião (data comemorativa)",
+    "Reserva",
+    "Preço por pessoa transparente",
+    "Experiência completa"
+   ],
+   "do": [
+    "Split foto do salão + texto",
+    "Cardápio com tipografia serifada e preços tabulares"
+   ],
+   "dont": [
+    "Gradiente dourado brilhante",
+    "Molduras rebuscadas",
+    "Carne gerada por IA"
+   ],
+   "compliance": [
+    "CDC art. 31 e 37",
+    "Lei 9.294/1996 (bebidas)"
+   ],
+   "required_qc": [
+    "QC_ALCOHOL_WARNING",
+    "QC_TABULAR_PRICES"
+   ],
+   "templates": [
+    "CHU_01",
+    "CHU_02",
+    "CHU_03"
+   ]
+  },
+  "doceria": {
+   "positioning": "Afeto, artesanal, presenteável.",
+   "tone_of_voice": "Delicado, caloroso, convidativo.",
+   "palette_roles": {
+    "dominant": "rosa empoeirado #E9C6C3 / creme #F7EFE6 ou cor da marca",
+    "support": "branco quente #FFFBF6",
+    "accent_price": "cacau #5B3A29",
+    "text": "#3A2A22"
+   },
+   "typography": {
+    "display": "Fraunces ou Playfair Display (itálico para acentos)",
+    "text": "Nunito Sans",
+    "alt": "Cormorant Garamond + Mulish"
+   },
+   "photography": "Macro com profundidade de campo rasa; corte mostrando recheio; props mínimos (prato, tecido, ingrediente real); vista 45° ou top-down para mesas.",
+   "lighting": "Luz natural de janela difusa, lateral/contra-luz suave, 5000K; rebatedor branco.",
+   "image_treatment": "Tons pastel sem lavar a cor do doce; highlights preservados; nada de 'glow' sonhador.",
+   "price_style": "Preço discreto mas legível; encomendas destacam prazo, não preço.",
+   "conversion_triggers": [
+    "Prazo de encomenda",
+    "Datas sazonais",
+    "Feito hoje/fresco",
+    "Presente"
+   ],
+   "do": [
+    "Muito respiro",
+    "Tipografia serifada com uma sans neutra",
+    "Paleta limitada a 3 cores"
+   ],
+   "dont": [
+    "Confetes/brilhos digitais",
+    "Fontes manuscritas ilegíveis",
+    "Mais de 3 doces diferentes por arte hero"
+   ],
+   "compliance": [
+    "CDC art. 37",
+    "Informar alérgenos quando o cliente fornecer (RDC 727/2022 aplica-se a rótulos; em anúncios, recomendação)"
+   ],
+   "required_qc": [
+    "QC_ASSET_INTEGRITY"
+   ],
+   "templates": [
+    "DOC_01",
+    "DOC_02",
+    "DOC_03"
+   ]
+  },
+  "sorveteria": {
+   "positioning": "Refresco, alegria, prazer imediato.",
+   "tone_of_voice": "Leve, divertido, direto.",
+   "palette_roles": {
+    "dominant": "cor da marca ou azul-gelo #CDE8F2 / menta #BFE6D3",
+    "support": "branco #FFFFFF",
+    "accent_price": "coral #FF6B5A",
+    "text": "#1D2A33"
+   },
+   "typography": {
+    "display": "Poppins ExtraBold ou Baloo 2",
+    "text": "Poppins",
+    "alt": "Rubik"
+   },
+   "photography": "Produto real com textura (bolas, calda escorrendo real, cobertura); fotos rápidas para evitar derretimento; fundo de cor sólida combinando com o sabor.",
+   "lighting": "Luz difusa fria-neutra 5500K, contra-luz para brilho da calda; fundo bem iluminado (high-key).",
+   "image_treatment": "Cores vivas porém fiéis ao sabor; sem sobressaturação; limpeza de gotas indesejadas.",
+   "price_style": "Preço em selo redondo/pílula de cor de acento; combos com preço único.",
+   "conversion_triggers": [
+    "Dia quente/clima",
+    "Sabor novo/limitado (se real)",
+    "Combo família",
+    "Delivery"
+   ],
+   "do": [
+    "Fundo sólido por sabor",
+    "Composição centralizada simples"
+   ],
+   "dont": [
+    "Gelo/fumaça falsa",
+    "Excesso de ilustrações",
+    "Texto sobre o produto"
+   ],
+   "compliance": [
+    "CDC art. 37"
+   ],
+   "required_qc": [
+    "QC_ASSET_INTEGRITY"
+   ],
+   "templates": [
+    "SOR_01",
+    "SOR_02",
+    "SOR_03"
+   ]
+  },
+  "hospital_veterinario": {
+   "positioning": "Confiança técnica, cuidado e disponibilidade.",
+   "tone_of_voice": "Sereno, empático, técnico sem jargão.",
+   "palette_roles": {
+    "dominant": "azul-petróleo #0F5C6E ou verde-clínico #2E7D6B ou cor da marca",
+    "support": "branco #FFFFFF / cinza claro #F2F5F6",
+    "accent_price": "não aplicável; acento CTA #F28C28",
+    "text": "#14232A"
+   },
+   "typography": {
+    "display": "Plus Jakarta Sans (SemiBold/Bold)",
+    "text": "Plus Jakarta Sans ou Source Sans 3",
+    "alt": "Manrope"
+   },
+   "photography": "Equipe real, estrutura real, animais de tutores com autorização; contato humano-animal genuíno; nada de procedimentos sangrentos.",
+   "lighting": "Luz natural/difusa, alta-chave, 5500K; ambiente limpo e organizado.",
+   "image_treatment": "Cor neutra, pele e pelagem naturais, sem filtros; leve redução de ruído.",
+   "price_style": "Sem preço por padrão. Campanhas só com aprovação do responsável técnico.",
+   "conversion_triggers": [
+    "Atendimento 24h/urgência",
+    "Agendamento fácil",
+    "Autoridade (equipe, estrutura)",
+    "Prevenção (vacinação)"
+   ],
+   "do": [
+    "Responsável técnico e CRMV visíveis",
+    "Ícones lineares consistentes",
+    "Uma mensagem por arte"
+   ],
+   "dont": [
+    "Fotos de banco com 'veterinários' genéricos",
+    "Apelo ao medo",
+    "Promessa de cura",
+    "Antes/depois"
+   ],
+   "compliance": [
+    "Normas do CFMV sobre publicidade (Código de Ética do Médico-Veterinário) — validar com responsável técnico",
+    "LGPD/direito de imagem para tutores e animais identificáveis"
+   ],
+   "required_qc": [
+    "QC_HEALTH_CLAIMS",
+    "QC_IMAGE_RIGHTS"
+   ],
+   "templates": [
+    "VET_01",
+    "VET_02",
+    "VET_03"
+   ]
+  },
+  "farmacia": {
+   "positioning": "Saúde acessível, confiança e conveniência.",
+   "tone_of_voice": "Claro, responsável, acolhedor.",
+   "palette_roles": {
+    "dominant": "cor da marca (frequentemente verde/vermelho/azul)",
+    "support": "branco #FFFFFF",
+    "accent_price": "amarelo #FFC400 ou cor de acento da marca",
+    "text": "#16202A"
+   },
+   "typography": {
+    "display": "Montserrat (Bold/ExtraBold)",
+    "text": "Open Sans ou Inter",
+    "alt": "Figtree"
+   },
+   "photography": "Embalagens frontais oficiais, fundo branco/recortado; dermocosméticos com ambiente clean; serviços com farmacêutico real.",
+   "lighting": "Luz difusa alta-chave, 5600K, sem reflexos no blister/embalagem.",
+   "image_treatment": "Fidelidade de cor da embalagem (crítico), recorte preciso, sombras curtas.",
+   "price_style": "Grade tipo encarte com preço por célula; 'leve X pague Y' só com regra do cliente.",
+   "conversion_triggers": [
+    "Preço/desconto",
+    "Programa de fidelidade (se existir)",
+    "Serviços de saúde",
+    "Entrega rápida"
+   ],
+   "do": [
+    "Advertências legais legíveis (≥ 18px)",
+    "Separar higiene/beleza de medicamentos"
+   ],
+   "dont": [
+    "Medicamento sob prescrição em anúncio",
+    "Promessa terapêutica",
+    "Imagens de doença/sofrimento"
+   ],
+   "compliance": [
+    "ANVISA RDC 96/2008 (propaganda de medicamentos) e normas vigentes",
+    "CFF/CRF (serviços farmacêuticos)",
+    "CDC"
+   ],
+   "required_qc": [
+    "QC_PHARMA_COMPLIANCE",
+    "QC_HEALTH_CLAIMS",
+    "QC_VALIDITY_PRESENT"
+   ],
+   "templates": [
+    "FAR_01",
+    "FAR_02",
+    "FAR_03"
+   ]
+  },
+  "loja_de_festas": {
+   "positioning": "Variedade, criatividade e solução completa para festas.",
+   "tone_of_voice": "Animado, prático, inspirador.",
+   "palette_roles": {
+    "dominant": "cor da marca",
+    "support": "branco/neutro #FAFAFA para destacar produtos coloridos",
+    "accent_price": "magenta #E0218A ou cor contrastante ao tema",
+    "text": "#1E1A2B"
+   },
+   "typography": {
+    "display": "Baloo 2 ou Fredoka (moderado)",
+    "text": "Nunito",
+    "alt": "Quicksand + Nunito"
+   },
+   "photography": "Mesa montada real (tema), produtos em grupos por tema, balões reais; fundos neutros para não competir com produtos multicoloridos.",
+   "lighting": "Luz difusa uniforme, alta-chave, 5500K.",
+   "image_treatment": "Cores fiéis aos produtos; nenhuma ilustração de personagem fora dos produtos.",
+   "price_style": "Preço por item ou por kit; selos de cor sólida.",
+   "conversion_triggers": [
+    "Data sazonal",
+    "Kit completo",
+    "Tema em alta",
+    "Reserva/aluguel"
+   ],
+   "do": [
+    "Fundo neutro quando o produto é colorido",
+    "Agrupamento por tema"
+   ],
+   "dont": [
+    "Personagens licenciados como decoração",
+    "Confetes digitais sobre tudo",
+    "Mais de 3 cores de acento"
+   ],
+   "compliance": [
+    "Lei 9.610/1998 (direitos autorais) e marcas registradas (Lei 9.279/1996)",
+    "CDC"
+   ],
+   "required_qc": [
+    "QC_IP_CHARACTERS"
+   ],
+   "templates": [
+    "FES_01",
+    "FES_02",
+    "FES_03"
+   ]
+  },
+  "loja_de_celulares": {
+   "positioning": "Tecnologia, desejo e condição de pagamento acessível.",
+   "tone_of_voice": "Moderno, objetivo, confiável.",
+   "palette_roles": {
+    "dominant": "preto #0B0C0E / grafite #1C1F24 ou cor da marca",
+    "support": "branco/cinza #E9ECEF",
+    "accent_price": "cor da marca ou azul elétrico #2F6BFF",
+    "text": "#FFFFFF sobre escuro"
+   },
+   "typography": {
+    "display": "Sora ou Space Grotesk",
+    "text": "Inter",
+    "alt": "Manrope"
+   },
+   "photography": "Imagens oficiais do fabricante (press kit autorizado) ou foto de estúdio do aparelho real; ângulo 3/4; tela com wallpaper oficial.",
+   "lighting": "Low-key cinematográfico: rim light de recorte, gradiente de luz sutil no fundo, reflexo de piso discreto.",
+   "image_treatment": "Reflexos controlados, sem poeira, cores do aparelho fiéis às oficiais.",
+   "price_style": "Preço à vista destacado + parcelamento completo; condição de troca só se real.",
+   "conversion_triggers": [
+    "Lançamento/disponibilidade",
+    "Parcelamento",
+    "Troca do usado (se real)",
+    "Garantia/assistência"
+   ],
+   "do": [
+    "Fundo escuro com um único feixe de luz",
+    "Uma condição de pagamento por arte"
+   ],
+   "dont": [
+    "Mock-up genérico do aparelho",
+    "Especificações inventadas",
+    "Logos de fabricantes alterados"
+   ],
+   "compliance": [
+    "CDC art. 31, 37 e 52 (crédito)",
+    "Lei 10.962/2004 / Decreto 5.903/2006",
+    "Guias de marca dos fabricantes"
+   ],
+   "required_qc": [
+    "QC_INSTALLMENT_DISCLOSURE",
+    "QC_TRADEMARK"
+   ],
+   "templates": [
+    "CEL_01",
+    "CEL_02",
+    "CEL_03"
+   ]
+  },
+  "empresa_de_eventos": {
+   "positioning": "Experiências memoráveis com execução impecável.",
+   "tone_of_voice": "Inspirador, sofisticado, seguro.",
+   "palette_roles": {
+    "dominant": "cor da marca ou off-black #121212",
+    "support": "marfim #F4F0E8",
+    "accent_price": "tom do evento (champanhe, verde-oliva)",
+    "text": "#121212 / #FFFFFF"
+   },
+   "typography": {
+    "display": "Cormorant Garamond ou Fraunces",
+    "text": "Work Sans",
+    "alt": "Syne + Inter (eventos jovens/shows)"
+   },
+   "photography": "Fotos reais de eventos realizados (com créditos e autorização), detalhes de decoração, plano geral do espaço; shows com público real.",
+   "lighting": "Luz ambiente preservada (golden hour, luz cênica); evitar flash chapado.",
+   "image_treatment": "Grading cinematográfico suave (sombras levemente frias, altas luzes quentes), consistente na série.",
+   "price_style": "Ingresso/pacote somente se informado; lotes com datas.",
+   "conversion_triggers": [
+    "Escassez real (lote/data)",
+    "Prova social (eventos realizados)",
+    "Orçamento rápido"
+   ],
+   "do": [
+    "Foto em sangria com texto mínimo",
+    "Data como herói em divulgação"
+   ],
+   "dont": [
+    "Atrações não confirmadas",
+    "Fotos de eventos de terceiros",
+    "Excesso de ornamentos"
+   ],
+   "compliance": [
+    "CDC",
+    "ECA/classificação etária quando aplicável",
+    "Direito de imagem"
+   ],
+   "required_qc": [
+    "QC_IMAGE_RIGHTS",
+    "QC_VALIDITY_PRESENT"
+   ],
+   "templates": [
+    "EVE_01",
+    "EVE_02",
+    "EVE_03"
+   ]
+  },
+  "varejo": {
+   "positioning": "Variedade, preço e conveniência.",
+   "tone_of_voice": "Direto, positivo, urgente quando há oferta.",
+   "palette_roles": {
+    "dominant": "cor da marca",
+    "support": "neutro #F5F5F5",
+    "accent_price": "vermelho #E1251B ou amarelo #FFD000",
+    "text": "#141414"
+   },
+   "typography": {
+    "display": "Archivo ou Barlow Condensed",
+    "text": "Inter",
+    "alt": "Roboto Flex"
+   },
+   "photography": "Produto real recortado ou em uso (lifestyle autorizado); escala coerente entre itens.",
+   "lighting": "Luz difusa de estúdio, 5500K; lifestyle com luz natural.",
+   "image_treatment": "Recorte limpo, sombras padronizadas, cor fiel.",
+   "price_style": "Selo de preço consistente; '% OFF' calculado pelo sistema.",
+   "conversion_triggers": [
+    "Liquidação com prazo",
+    "Parcelamento",
+    "Novidade",
+    "Retirada na loja"
+   ],
+   "do": [
+    "Um herói por arte",
+    "Série visual consistente"
+   ],
+   "dont": [
+    "Selos múltiplos competindo",
+    "Descontos sem preço de referência real"
+   ],
+   "compliance": [
+    "CDC art. 31 e 37",
+    "Lei 10.962/2004 / Decreto 5.903/2006"
+   ],
+   "required_qc": [
+    "QC_VALIDITY_PRESENT",
+    "QC_MISLEADING",
+    "QC_INSTALLMENT_DISCLOSURE"
+   ],
+   "templates": [
+    "VAR_01",
+    "VAR_02",
+    "VAR_03"
+   ]
+  }
+ }
+}

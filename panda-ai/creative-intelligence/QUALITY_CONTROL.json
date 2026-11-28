@@ -1,0 +1,43 @@
+{
+ "version": "1.0.0",
+ "severity": {"blocker": "Impede publicação.", "major": "Exige correção antes de aprovar.", "minor": "Recomendação; registrar."},
+ "pipeline": ["1_data_validation", "2_render", "3_automated_checks", "4_score", "5_human_review", "6_export"],
+ "approval": {"auto_reject_if_any": "blocker", "min_score_for_human_review": 85, "human_approval_required": true, "notes": "Nenhuma arte é publicada sem aprovação humana do cliente ou do diretor de arte."},
+ "scoring": {"start": 100, "major": -10, "minor": -3},
+ "checks": [
+  {"id": "QC_DATA_FIDELITY", "severity": "blocker", "rule": "Todo produto, preço, marca, data, endereço e telefone renderizado deve existir no payload do cliente (provenance=client_data) e ser idêntico ao valor de origem.", "method": "auto: comparar texto das camadas vinculadas com payload; hash do payload em GUIDE_META"},
+  {"id": "QC_ASSET_INTEGRITY", "severity": "blocker", "rule": "Fotos, embalagens e logomarcas sem alteração de forma, cor, texto ou rótulo. Permitido: recorte, ajuste global de exposição/balanço de branco, sombra externa.", "method": "auto: proporção do smart object = original; diff perceptual dentro da máscara; humano: conferência visual"},
+  {"id": "QC_PRICE_FORMAT", "severity": "blocker", "rule": "Preço no padrão pt-BR 'R$ 1.234,56'; derivado de centavos inteiros; unidade quando venda a peso; preço antigo só se > atual.", "method": "auto"},
+  {"id": "QC_VALIDITY_PRESENT", "severity": "blocker", "rule": "Arte com preço exibe período de validade ou condição ('enquanto durarem os estoques') fornecido pelo cliente.", "method": "auto: camada VALIDITY visível e não vazia"},
+  {"id": "QC_CONTRAST", "severity": "major", "rule": "Contraste WCAG: texto < 48px ≥ 4,5:1; ≥ 48px ou bold ≥ 36px ≥ 3:1; preço ≥ 7:1 recomendado (mínimo 4,5:1).", "method": "auto: amostrar luminância média sob bounding box de cada camada de texto"},
+  {"id": "QC_MIN_FONT", "severity": "major", "rule": "Tamanho mínimo a 1080px de largura: corpo 22px, legal 18px; story 24px; A4 impresso 7pt legal, 9pt corpo.", "method": "auto"},
+  {"id": "QC_SAFE_AREA", "severity": "major", "rule": "Nenhum texto, preço, logo ou CTA fora da área segura do formato. Sangria só para fundo e imagens marcadas bleed.", "method": "auto: bounding boxes vs GUIDE_SAFE_AREA"},
+  {"id": "QC_STORY_UI_ZONES", "severity": "major", "rule": "Story: topo 250px e base 340px livres de conteúdo crítico.", "method": "auto"},
+  {"id": "QC_LAYER_NAMING", "severity": "major", "rule": "Todas as camadas seguem PSD_LAYER_SCHEMA.json; camadas obrigatórias do template presentes.", "method": "auto: regex + lista psd_layers do template"},
+  {"id": "QC_RESOLUTION", "severity": "major", "rule": "Nenhuma imagem ampliada acima de 120% da resolução nativa; impresso ≥ 300 ppi efetivo (mínimo aceitável 200 ppi para fotos de fundo).", "method": "auto: metadado de origem × escala do smart object"},
+  {"id": "QC_HIERARCHY_SINGLE_FOCUS", "severity": "major", "rule": "Um único foco dominante (produto ou preço ou data). O elemento de foco é ≥ 1,6× maior que o segundo nível.", "method": "auto: razão de áreas/tamanhos; humano: teste de 3 segundos"},
+  {"id": "QC_TEXT_DENSITY", "severity": "major", "rule": "Texto ≤ 25% da área (feed/story) excluindo preço; headline ≤ 6 palavras recomendado, máximo 10.", "method": "auto: soma das bounding boxes de texto / área"},
+  {"id": "QC_FONT_FAMILIES", "severity": "major", "rule": "Máximo 2 famílias tipográficas por arte (marca do cliente pode substituir uma).", "method": "auto"},
+  {"id": "QC_LOGO_CLEARSPACE", "severity": "major", "rule": "Logo com respiro ≥ 0,5 × altura do símbolo; largura ≥ 160px a 1080w; versão POS/NEG correta para o fundo.", "method": "auto"},
+  {"id": "QC_GRID_UNIFORM", "severity": "major", "rule": "Células com mesmo tamanho, mesma escala ótica de produto (variação ≤ 15%), preços com mesmo tamanho e alinhamento de baseline.", "method": "auto"},
+  {"id": "QC_TABULAR_PRICES", "severity": "minor", "rule": "Listas com preços alinhados à direita e algarismos tabulares.", "method": "auto"},
+  {"id": "QC_NO_AI_LOOK", "severity": "major", "rule": "Reprovar: gradientes múltiplos sem função, brilhos/lens flare, 3D genérico, texto gerado por IA em imagem, mãos/rostos sintéticos, sombras incoerentes com a luz, glow em texto, mais de 2 efeitos de camada por elemento, decoração que compete com o produto.", "method": "humano + auto (contagem de layer styles e camadas DECOR_)"},
+  {"id": "QC_IMAGE_RIGHTS", "severity": "blocker", "rule": "Pessoas, obras e locais identificáveis somente com autorização de uso de imagem registrada (LGPD e Código Civil art. 20).", "method": "auto: flag rights_cleared no asset; humano"},
+  {"id": "QC_TRADEMARK", "severity": "major", "rule": "Marcas de terceiros (fabricantes) usadas apenas em fotos oficiais/autorizadas, sem alteração e respeitando guias de marca.", "method": "humano"},
+  {"id": "QC_IP_CHARACTERS", "severity": "blocker", "rule": "Personagens licenciados aparecem apenas nos produtos oficiais fotografados, nunca como ilustração da arte.", "method": "humano"},
+  {"id": "QC_INSTALLMENT_DISCLOSURE", "severity": "blocker", "rule": "Parcelamento exibe nº de parcelas, valor da parcela, preço à vista e, com juros, taxa e valor total (CDC e Lei 10.962/2004 / Decreto 5.903/2006).", "method": "auto: campos completos"},
+  {"id": "QC_ALCOHOL_WARNING", "severity": "blocker", "rule": "Bebida alcoólica exibe advertência conforme Lei 9.294/1996 e autorregulamentação CONAR (texto padrão definido pelo jurídico do cliente).", "method": "auto: categoria do produto → camada MANDATORY_WARNING/LEGAL visível"},
+  {"id": "QC_PHARMA_COMPLIANCE", "severity": "blocker", "rule": "Sem anúncio ao público de medicamento sob prescrição; MIP com advertência exigida pela norma ANVISA vigente (RDC 96/2008 e atualizações); sem promessa de cura.", "method": "auto: categoria do produto; humano: farmacêutico responsável"},
+  {"id": "QC_HEALTH_CLAIMS", "severity": "blocker", "rule": "Saúde humana/animal: sem garantias de resultado, sem antes/depois, sem preço de procedimento salvo aprovação do responsável técnico; nome e registro (CRMV/CRF) do responsável técnico visíveis.", "method": "humano: responsável técnico"},
+  {"id": "QC_MISLEADING", "severity": "blocker", "rule": "Nada que induza a erro (CDC art. 37): '% OFF' calculado pelo sistema, 'menor preço' só com comprovação do cliente, sem asteriscos que contradigam a headline.", "method": "auto + humano"},
+  {"id": "QC_SPELLING", "severity": "major", "rule": "Ortografia pt-BR, acentuação, R$ com espaço, datas DD/MM, horário 24h '18h' ou '18h30'.", "method": "auto: corretor + regras"},
+  {"id": "QC_EXPORT", "severity": "major", "rule": "Dimensão e perfil de cor do formato; GUIDES ocultos; nome de arquivo no padrão; peso ≤ 1,5 MB (social).", "method": "auto"}
+ ],
+ "human_review_checklist": [
+  "Teste de 3 segundos: o que é vendido, por quanto e o que fazer?",
+  "A arte parece feita por um diretor de arte para esta marca, e não um modelo genérico?",
+  "A foto do produto está apetitosa/desejável e fiel ao real?",
+  "Existe algum elemento que pode ser removido sem perda? Remova.",
+  "Dados conferidos contra a fonte do cliente (preço, validade, endereço)."
+ ]
+}
