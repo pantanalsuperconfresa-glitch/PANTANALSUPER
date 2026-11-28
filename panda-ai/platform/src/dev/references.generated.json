@@ -1,0 +1,1132 @@
+{
+ "references": [
+  {
+   "code": "REF-SUP-001",
+   "name": "Açougue Bora Acender a Brasa Social Media PSD Editável",
+   "platform": "Designi",
+   "original_link": "https://www.designi.com.br/3ad1eda7dda21636",
+   "designi_id": "13593117",
+   "author": null,
+   "search_category": "Açougue",
+   "thumbnail": {
+    "url": "https://img.cdndsgni.com/preview/13593117.jpg",
+    "policy": "Prévia pública com marca d'água do Designi, servida pelo próprio site. Uso apenas para avaliação interna (hotlink); não copiar para a biblioteca nem redistribuir. Termos de uso de miniaturas não verificados."
+   },
+   "format": {
+    "preview_px": [
+     810,
+     1080
+    ],
+    "aspect": "3:4 (retrato)",
+    "note": "Dimensão da prévia, não do PSD."
+   },
+   "license": {
+    "designi_label": "Premium",
+    "designi_page_text": "Página informa uso comercial e pessoal, sem atribuição, para quem baixa o arquivo.",
+    "panda_use": "Somente referência de princípios. Nenhum arquivo foi baixado; nenhum elemento será copiado."
+   },
+   "psd_availability": {
+    "file_format": "PSD",
+    "size": "14.47 MB",
+    "premium_only": false,
+    "layer_structure": "Não verificada (exigiria download)."
+   },
+   "segment": "supermercado",
+   "categories": [
+    "Açougue",
+    "Campanhas institucionais"
+   ],
+   "analysis": {
+    "composition": "Hero único central: tábua com carne fatiada em perspectiva 3/4 sobre palavra gigante de fundo ('AÇOUGUE') em vermelho/preto, cortada pelas bordas. Headline no terço superior, rodapé com QR, endereço e WhatsApp.",
+    "typography": "Display condensada caixa alta preta em 2 níveis ('BORA ACENDER' menor, vermelho; 'A BRASA!' maior, preto). Texto de apoio sans pequena. Hierarquia limpa de 3 níveis.",
+    "products": "1 produto como herói, ~45% da área, centralizado sobre a palavra de fundo.",
+    "price_tags": "Sem preço (peça de desejo/institucional). Botão-pílula vermelho 'Peça no Zap'.",
+    "seals": "Nenhum selo; tag pequena superior 'nos siga nas redes sociais'.",
+    "icons": "Ícones lineares mínimos no rodapé (localização, WhatsApp).",
+    "backgrounds": "Bege/creme liso com palavra tipográfica gigante como textura.",
+    "lighting": "Foto de estúdio com luz lateral quente; brilho de gordura preservado.",
+    "shadows": "Sombra de contato suave sob a tábua.",
+    "gradients": "Nenhum.",
+    "three_d": "Nenhum (profundidade só pela foto).",
+    "info_org": "Topo: headline. Centro: produto. Base: linha de apoio + CTA + faixa de contatos em 3 colunas."
+   },
+   "automation_compatibility": "Alta: poucas camadas, um smart object de produto, textos curtos. A palavra de fundo pode ser camada de texto vinculada à categoria.",
+   "technical_evaluation": {
+    "scores_0_10": {
+     "composicao": 9,
+     "hierarquia": 9,
+     "tipografia": 9,
+     "fotografia": 8,
+     "contraste": 9,
+     "legibilidade": 8,
+     "consistencia": 9,
+     "produto_preco": 7,
+     "automacao": 9
+    },
+    "average_applicable": 8.6,
+    "note": "0 = não se aplica. Avaliação visual pela prévia."
+   },
+   "classification": "Premium",
+   "reusable_original_elements": [
+    "Palavra-fundo tipográfica gigante (BACKGROUND_WORD)",
+    "Rodapé de contatos em 3 colunas",
+    "Botão-pílula CTA",
+    "Layout hero editorial sem preço"
+   ],
+   "approval_status": "PENDENTE_DIRETOR_CRIATIVO",
+   "viewed": true,
+   "triage_code": "C8"
+  },
+  {
+   "code": "REF-SUP-002",
+   "name": "Black Friday Supermercado a Espera Acabou Social Media PSD Editável",
+   "platform": "Designi",
+   "original_link": "https://www.designi.com.br/7f51802e5e5c8d0f",
+   "designi_id": "13506680",
+   "author": null,
+   "search_category": "Black Friday",
+   "thumbnail": {
+    "url": "https://img.cdndsgni.com/preview/13506680.jpg",
+    "policy": "Prévia pública com marca d'água do Designi, servida pelo próprio site. Uso apenas para avaliação interna (hotlink); não copiar para a biblioteca nem redistribuir. Termos de uso de miniaturas não verificados."
+   },
+   "format": {
+    "preview_px": [
+     810,
+     1080
+    ],
+    "aspect": "3:4 (retrato)",
+    "note": "Dimensão da prévia, não do PSD."
+   },
+   "license": {
+    "designi_label": "Premium",
+    "designi_page_text": "Página informa uso comercial e pessoal, sem atribuição, para quem baixa o arquivo.",
+    "panda_use": "Somente referência de princípios. Nenhum arquivo foi baixado; nenhum elemento será copiado."
+   },
+   "psd_availability": {
+    "file_format": "PSD",
+    "size": "89.73 MB",
+    "premium_only": false,
+    "layer_structure": "Não verificada (exigiria download)."
+   },
+   "segment": "supermercado",
+   "categories": [
+    "Black Friday"
+   ],
+   "analysis": {
+    "composition": "Composição tipográfica central sobre fundo escuro: título 'BLACK FRIDAY' metálico no topo, frase de apoio e dois números-herói lado a lado ('80% OFF' e '12x').",
+    "typography": "Hierarquia exemplar baseada em numerais: números em display bold branca muito grande, unidades e complementos em laranja menor. Sans geométrica para a frase.",
+    "products": "Sem produtos: a oferta é o próprio número.",
+    "price_tags": "Não há etiqueta; o desconto e o parcelamento são os heróis tipográficos.",
+    "seals": "Título 3D metálico com carrinho (único efeito pesado da peça).",
+    "icons": "Carrinhos de compra em linha como textura discreta no fundo.",
+    "backgrounds": "Preto/grafite com textura de ícones em baixo contraste.",
+    "lighting": "Brilho especular no título 3D; restante plano.",
+    "shadows": "Sombras internas no título 3D.",
+    "gradients": "Metálico apenas no título.",
+    "three_d": "Título em 3D metálico.",
+    "info_org": "Título → promessa → 2 números-herói → rodapé com logo, endereço e contato."
+   },
+   "automation_compatibility": "Alta: números e textos são camadas de texto simples; título 3D pode ser trocado por lockup próprio plano.",
+   "technical_evaluation": {
+    "scores_0_10": {
+     "composicao": 8,
+     "hierarquia": 10,
+     "tipografia": 8,
+     "fotografia": 0,
+     "contraste": 9,
+     "legibilidade": 9,
+     "consistencia": 9,
+     "produto_preco": 8,
+     "automacao": 9
+    },
+    "average_applicable": 8.8,
+    "note": "0 = não se aplica. Avaliação visual pela prévia."
+   },
+   "classification": "Premium",
+   "reusable_original_elements": [
+    "Bloco 'número-herói' duplo (% OFF + parcelas)",
+    "Textura de fundo com ícones em baixo contraste",
+    "Rodapé escuro de 3 colunas"
+   ],
+   "approval_status": "PENDENTE_DIRETOR_CRIATIVO",
+   "viewed": true,
+   "triage_code": "C23"
+  },
+  {
+   "code": "REF-SUP-003",
+   "name": "Encarte É Dia de Feira Sinônimo de Saúde Social Media PSD Editável",
+   "platform": "Designi",
+   "original_link": "https://www.designi.com.br/395441126e5c3b81",
+   "designi_id": "13514553",
+   "author": null,
+   "search_category": "Hortifruti",
+   "thumbnail": {
+    "url": "https://img.cdndsgni.com/preview/13514553.jpg",
+    "policy": "Prévia pública com marca d'água do Designi, servida pelo próprio site. Uso apenas para avaliação interna (hotlink); não copiar para a biblioteca nem redistribuir. Termos de uso de miniaturas não verificados."
+   },
+   "format": {
+    "preview_px": [
+     810,
+     1080
+    ],
+    "aspect": "3:4 (retrato)",
+    "note": "Dimensão da prévia, não do PSD."
+   },
+   "license": {
+    "designi_label": "Premium",
+    "designi_page_text": "Página informa uso comercial e pessoal, sem atribuição, para quem baixa o arquivo.",
+    "panda_use": "Somente referência de princípios. Nenhum arquivo foi baixado; nenhum elemento será copiado."
+   },
+   "psd_availability": {
+    "file_format": "PSD",
+    "size": "43.39 MB",
+    "premium_only": false,
+    "layer_structure": "Não verificada (exigiria download)."
+   },
+   "segment": "supermercado",
+   "categories": [
+    "Hortifruti",
+    "Encarte de ofertas"
+   ],
+   "analysis": {
+    "composition": "Grade 3×2 de caixotes de madeira com hortifrúti real, cada um com etiqueta de nome e preço/kg abaixo; selo 'É dia de feira' e QR na base. Topo com frase em branco sobre verde.",
+    "typography": "Sans bold branca para a frase de topo; etiquetas de nome em verde-escuro e preço em caixa branca. Consistente entre células.",
+    "products": "6 itens em módulos idênticos (caixotes) — escala ótica uniforme.",
+    "price_tags": "Barra horizontal com nome à esquerda e 'R$ X,XX kg' em caixa clara à direita; unidade sempre presente.",
+    "seals": "Selo tipográfico 3D 'É DIA DE FEIRA' na base.",
+    "icons": "Ícone de envio/compartilhar no topo; ícones de pagamento no rodapé.",
+    "backgrounds": "Verde sólido da categoria hortifrúti.",
+    "lighting": "Fotos de caixotes com luz difusa e cores naturais.",
+    "shadows": "Sombras de contato dos caixotes coerentes.",
+    "gradients": "Leve, no selo.",
+    "three_d": "Selo de título 3D.",
+    "info_org": "Frase de abertura → grade de preços → selo + QR + contatos."
+   },
+   "automation_compatibility": "Muito alta: módulo caixote+etiqueta replicável por índice (PRODUCT_IMAGE_NN / PRODUCT_PRICE_NN).",
+   "technical_evaluation": {
+    "scores_0_10": {
+     "composicao": 9,
+     "hierarquia": 8,
+     "tipografia": 8,
+     "fotografia": 9,
+     "contraste": 8,
+     "legibilidade": 8,
+     "consistencia": 9,
+     "produto_preco": 9,
+     "automacao": 10
+    },
+    "average_applicable": 8.7,
+    "note": "0 = não se aplica. Avaliação visual pela prévia."
+   },
+   "classification": "Premium",
+   "reusable_original_elements": [
+    "Módulo 'caixote' de hortifrúti com etiqueta preço/kg",
+    "Barra de etiqueta nome+preço",
+    "Fundo verde de categoria"
+   ],
+   "approval_status": "PENDENTE_DIRETOR_CRIATIVO",
+   "viewed": true,
+   "triage_code": "C4"
+  },
+  {
+   "code": "REF-SUP-004",
+   "name": "Encarte Super Promoção a Excelência dos nossos Cortes Premium Social Media PSD Editável",
+   "platform": "Designi",
+   "original_link": "https://www.designi.com.br/35767246393ecc85",
+   "designi_id": "12949358",
+   "author": null,
+   "search_category": "Açougue",
+   "thumbnail": {
+    "url": "https://img.cdndsgni.com/preview/12949358.jpg",
+    "policy": "Prévia pública com marca d'água do Designi, servida pelo próprio site. Uso apenas para avaliação interna (hotlink); não copiar para a biblioteca nem redistribuir. Termos de uso de miniaturas não verificados."
+   },
+   "format": {
+    "preview_px": [
+     810,
+     1080
+    ],
+    "aspect": "3:4 (retrato)",
+    "note": "Dimensão da prévia, não do PSD."
+   },
+   "license": {
+    "designi_label": "Premium",
+    "designi_page_text": "Página informa uso comercial e pessoal, sem atribuição, para quem baixa o arquivo.",
+    "panda_use": "Somente referência de princípios. Nenhum arquivo foi baixado; nenhum elemento será copiado."
+   },
+   "psd_availability": {
+    "file_format": "PSD",
+    "size": "24.04 MB",
+    "premium_only": false,
+    "layer_structure": "Não verificada (exigiria download)."
+   },
+   "segment": "supermercado",
+   "categories": [
+    "Açougue",
+    "Encarte de ofertas"
+   ],
+   "analysis": {
+    "composition": "Grade 3×3 de cortes em cards escuros com borda vermelha fina; cabeçalho com título promocional à esquerda e texto premium à direita; rodapé com CTA.",
+    "typography": "Título 3D em vermelho/branco; texto de apoio em sans com destaque vermelho em 'cortes premium'. Nomes e preços pequenos e alinhados.",
+    "products": "9 cortes em células idênticas, fotos recortadas em fundo neutro.",
+    "price_tags": "Linha de texto 'R$ XX,XX o kg' abaixo de cada corte, sem selo — discreta e uniforme.",
+    "seals": "Título 'SUPER PROMOÇÃO' 3D com cifrão.",
+    "icons": "Ícones de pagamento, QR e churrasqueira no rodapé.",
+    "backgrounds": "Preto com pontos vermelhos decorativos sutis.",
+    "lighting": "Fotos de carne com luz suave e cor natural.",
+    "shadows": "Mínimas.",
+    "gradients": "Só no título.",
+    "three_d": "Título 3D.",
+    "info_org": "Cabeçalho duplo → grade 3×3 → rodapé com CTA e contatos."
+   },
+   "automation_compatibility": "Muito alta: grade modular de 9 células com binding direto.",
+   "technical_evaluation": {
+    "scores_0_10": {
+     "composicao": 9,
+     "hierarquia": 7,
+     "tipografia": 7,
+     "fotografia": 8,
+     "contraste": 8,
+     "legibilidade": 7,
+     "consistencia": 10,
+     "produto_preco": 8,
+     "automacao": 10
+    },
+    "average_applicable": 8.2,
+    "note": "0 = não se aplica. Avaliação visual pela prévia."
+   },
+   "classification": "Premium",
+   "reusable_original_elements": [
+    "Card de corte escuro com borda de acento",
+    "Grade 3×3 de açougue",
+    "Linha de preço por kg"
+   ],
+   "approval_status": "PENDENTE_DIRETOR_CRIATIVO",
+   "viewed": true,
+   "triage_code": "C9"
+  },
+  {
+   "code": "REF-SUP-005",
+   "name": "Black Friday Supermercado Aqui os Descontos São Reais Social Media PSD Editável",
+   "platform": "Designi",
+   "original_link": "https://www.designi.com.br/dc25a227a46f3bfa",
+   "designi_id": "13506682",
+   "author": null,
+   "search_category": "Black Friday",
+   "thumbnail": {
+    "url": "https://img.cdndsgni.com/preview/13506682.jpg",
+    "policy": "Prévia pública com marca d'água do Designi, servida pelo próprio site. Uso apenas para avaliação interna (hotlink); não copiar para a biblioteca nem redistribuir. Termos de uso de miniaturas não verificados."
+   },
+   "format": {
+    "preview_px": [
+     810,
+     1080
+    ],
+    "aspect": "3:4 (retrato)",
+    "note": "Dimensão da prévia, não do PSD."
+   },
+   "license": {
+    "designi_label": "Premium",
+    "designi_page_text": "Página informa uso comercial e pessoal, sem atribuição, para quem baixa o arquivo.",
+    "panda_use": "Somente referência de princípios. Nenhum arquivo foi baixado; nenhum elemento será copiado."
+   },
+   "psd_availability": {
+    "file_format": "PSD",
+    "size": "94.81 MB",
+    "premium_only": false,
+    "layer_structure": "Não verificada (exigiria download)."
+   },
+   "segment": "supermercado",
+   "categories": [
+    "Black Friday",
+    "Encarte de ofertas"
+   ],
+   "analysis": {
+    "composition": "Metade superior com 3 embalagens do produto em leque sobre prato montado; metade inferior dividida: lockup 'BLACK FRIDAY' à esquerda e frase à direita; preço ancorado à direita do produto.",
+    "typography": "Frase 'Aqui os descontos são reais.' em sans bold branca com ênfase; preço com R$ pequeno, inteiro grande e centavos sobrescritos em branco.",
+    "products": "1 produto (3 unidades) + sugestão de uso (prato), herói ~50% da área.",
+    "price_tags": "Preço tipográfico sem caixa, com 'Nome do produto' acima e 'cada' abaixo.",
+    "seals": "Lockup Black Friday metálico pequeno.",
+    "icons": "Carrinhos lineares no fundo; ícones de contato no rodapé.",
+    "backgrounds": "Preto com textura de ícones.",
+    "lighting": "Luz de estúdio frontal-lateral na embalagem; prato com luz quente.",
+    "shadows": "Sombras de contato coerentes nas embalagens.",
+    "gradients": "Nenhum relevante.",
+    "three_d": "Lockup metálico.",
+    "info_org": "Produto → preço → selo + frase → rodapé."
+   },
+   "automation_compatibility": "Alta: produto em smart object, preço em 3 camadas (int/dec/unidade).",
+   "technical_evaluation": {
+    "scores_0_10": {
+     "composicao": 9,
+     "hierarquia": 9,
+     "tipografia": 8,
+     "fotografia": 9,
+     "contraste": 9,
+     "legibilidade": 9,
+     "consistencia": 9,
+     "produto_preco": 10,
+     "automacao": 9
+    },
+    "average_applicable": 9,
+    "note": "0 = não se aplica. Avaliação visual pela prévia."
+   },
+   "classification": "Premium",
+   "reusable_original_elements": [
+    "Anatomia de preço tipográfico sem selo",
+    "Composição produto + sugestão de uso",
+    "Split inferior selo/frase"
+   ],
+   "approval_status": "PENDENTE_DIRETOR_CRIATIVO",
+   "viewed": true,
+   "triage_code": "C24"
+  },
+  {
+   "code": "REF-SUP-006",
+   "name": "Açougue Carne Fresca Todos os Dias Social Media PSD Editável",
+   "platform": "Designi",
+   "original_link": "https://www.designi.com.br/5530c63d370d5ad1",
+   "designi_id": "13371297",
+   "author": null,
+   "search_category": "Açougue",
+   "thumbnail": {
+    "url": "https://img.cdndsgni.com/preview/13371297.jpg",
+    "policy": "Prévia pública com marca d'água do Designi, servida pelo próprio site. Uso apenas para avaliação interna (hotlink); não copiar para a biblioteca nem redistribuir. Termos de uso de miniaturas não verificados."
+   },
+   "format": {
+    "preview_px": [
+     864,
+     1080
+    ],
+    "aspect": "4:5 (retrato feed)",
+    "note": "Dimensão da prévia, não do PSD."
+   },
+   "license": {
+    "designi_label": "Premium",
+    "designi_page_text": "Página informa uso comercial e pessoal, sem atribuição, para quem baixa o arquivo.",
+    "panda_use": "Somente referência de princípios. Nenhum arquivo foi baixado; nenhum elemento será copiado."
+   },
+   "psd_availability": {
+    "file_format": "PSD",
+    "size": "66.37 MB",
+    "premium_only": false,
+    "layer_structure": "Não verificada (exigiria download)."
+   },
+   "segment": "supermercado",
+   "categories": [
+    "Açougue",
+    "Campanhas institucionais"
+   ],
+   "analysis": {
+    "composition": "Foto ambiente em sangria (açougueiro na vitrine refrigerada) à direita; coluna tipográfica à esquerda com headline condensada branca e texto de apoio.",
+    "typography": "Display condensada branca em 4 linhas, ritmo forte; corpo em sans pequena; destaque em vermelho.",
+    "products": "Sem produto isolado: a vitrine é a prova de frescor.",
+    "price_tags": "Sem preço.",
+    "seals": "Nenhum.",
+    "icons": "QR code e ícones de redes no rodapé.",
+    "backgrounds": "A própria fotografia escurecida, com vinheta.",
+    "lighting": "Luz ambiente fria da vitrine + luz quente no personagem; clima cinematográfico.",
+    "shadows": "Naturais da foto.",
+    "gradients": "Vinheta escura para legibilidade.",
+    "three_d": "Nenhum.",
+    "info_org": "Headline → argumento → CTA QR → marca no rodapé."
+   },
+   "automation_compatibility": "Alta: foto em cover + 3 textos. Exige foto real do cliente (não verificável na prévia se a imagem é fotografia real ou sintética).",
+   "technical_evaluation": {
+    "scores_0_10": {
+     "composicao": 9,
+     "hierarquia": 9,
+     "tipografia": 9,
+     "fotografia": 9,
+     "contraste": 9,
+     "legibilidade": 8,
+     "consistencia": 9,
+     "produto_preco": 0,
+     "automacao": 8
+    },
+    "average_applicable": 8.8,
+    "note": "0 = não se aplica. Avaliação visual pela prévia."
+   },
+   "classification": "Premium",
+   "reusable_original_elements": [
+    "Layout split foto-ambiente + coluna tipográfica",
+    "Vinheta de legibilidade",
+    "Headline condensada em bloco"
+   ],
+   "approval_status": "PENDENTE_DIRETOR_CRIATIVO",
+   "viewed": true,
+   "triage_code": "C13"
+  },
+  {
+   "code": "REF-SUP-007",
+   "name": "Black Friday Supermercado Ofertas Vem Aproveitar PSD Editável",
+   "platform": "Designi",
+   "original_link": "https://www.designi.com.br/c1f4505555003d34",
+   "designi_id": "14040165",
+   "author": null,
+   "search_category": "Black Friday",
+   "thumbnail": {
+    "url": "https://img.cdndsgni.com/preview/14040165.jpg",
+    "policy": "Prévia pública com marca d'água do Designi, servida pelo próprio site. Uso apenas para avaliação interna (hotlink); não copiar para a biblioteca nem redistribuir. Termos de uso de miniaturas não verificados."
+   },
+   "format": {
+    "preview_px": [
+     1080,
+     1350
+    ],
+    "aspect": "4:5 (retrato feed)",
+    "note": "Dimensão da prévia, não do PSD."
+   },
+   "license": {
+    "designi_label": "Premium",
+    "designi_page_text": "Página informa uso comercial e pessoal, sem atribuição, para quem baixa o arquivo.",
+    "panda_use": "Somente referência de princípios. Nenhum arquivo foi baixado; nenhum elemento será copiado."
+   },
+   "psd_availability": {
+    "file_format": "PSD",
+    "size": "18.97 MB",
+    "premium_only": false,
+    "layer_structure": "Não verificada (exigiria download)."
+   },
+   "segment": "supermercado",
+   "categories": [
+    "Black Friday"
+   ],
+   "analysis": {
+    "composition": "Embalagens de leite em pó em perspectiva sobre fundo preto com bloco amarelo; selo Black Friday em etiqueta pendurada; título condensado à direita.",
+    "typography": "Display condensada amarela/branca empilhada à direita; preço com inteiro gigante em caixa escura arredondada.",
+    "products": "1 produto (2 embalagens) dominante.",
+    "price_tags": "Caixa escura arredondada com 'Nome do produto / A partir de / R$ 16,00'.",
+    "seals": "Etiqueta pendurada 3D 'BLACK FRIDAY' (lockup forte, porém pesado).",
+    "icons": "Mínimos.",
+    "backgrounds": "Preto com bloco amarelo geométrico.",
+    "lighting": "Estúdio, alto contraste.",
+    "shadows": "Sombras duras coerentes.",
+    "gradients": "No selo.",
+    "three_d": "Selo 3D.",
+    "info_org": "Selo → produto → preço → título lateral."
+   },
+   "automation_compatibility": "Média-alta: selo 3D precisaria ser substituído por versão própria.",
+   "technical_evaluation": {
+    "scores_0_10": {
+     "composicao": 8,
+     "hierarquia": 8,
+     "tipografia": 8,
+     "fotografia": 8,
+     "contraste": 10,
+     "legibilidade": 8,
+     "consistencia": 8,
+     "produto_preco": 8,
+     "automacao": 7
+    },
+    "average_applicable": 8.1,
+    "note": "0 = não se aplica. Avaliação visual pela prévia."
+   },
+   "classification": "Profissional",
+   "reusable_original_elements": [
+    "Paleta preto+amarelo de alto contraste",
+    "Caixa de preço arredondada escura",
+    "Título condensado empilhado lateral"
+   ],
+   "approval_status": "PENDENTE_DIRETOR_CRIATIVO",
+   "viewed": true,
+   "triage_code": "C26"
+  },
+  {
+   "code": "REF-SUP-008",
+   "name": "Black Friday Supermercado Aproveite as Ofertas Churrasco Açougue Social Media PSD Editável",
+   "platform": "Designi",
+   "original_link": "https://www.designi.com.br/36c6f5ed8af85cd9",
+   "designi_id": "13506683",
+   "author": null,
+   "search_category": "Black Friday",
+   "thumbnail": {
+    "url": "https://img.cdndsgni.com/preview/13506683.jpg",
+    "policy": "Prévia pública com marca d'água do Designi, servida pelo próprio site. Uso apenas para avaliação interna (hotlink); não copiar para a biblioteca nem redistribuir. Termos de uso de miniaturas não verificados."
+   },
+   "format": {
+    "preview_px": [
+     810,
+     1080
+    ],
+    "aspect": "3:4 (retrato)",
+    "note": "Dimensão da prévia, não do PSD."
+   },
+   "license": {
+    "designi_label": "Premium",
+    "designi_page_text": "Página informa uso comercial e pessoal, sem atribuição, para quem baixa o arquivo.",
+    "panda_use": "Somente referência de princípios. Nenhum arquivo foi baixado; nenhum elemento será copiado."
+   },
+   "psd_availability": {
+    "file_format": "PSD",
+    "size": "95.71 MB",
+    "premium_only": false,
+    "layer_structure": "Não verificada (exigiria download)."
+   },
+   "segment": "supermercado",
+   "categories": [
+    "Black Friday",
+    "Açougue"
+   ],
+   "analysis": {
+    "composition": "Cortes crus sobre tábua redonda no centro; lockup Black Friday no topo esquerdo e chamada à direita; preço por kg no lado direito.",
+    "typography": "Sans bold branca e laranja; preço grande com '/KG'.",
+    "products": "1 produto (2 cortes) central.",
+    "price_tags": "Preço tipográfico com nome do corte acima e /KG.",
+    "seals": "Lockup Black Friday metálico.",
+    "icons": "Carrinhos no fundo; QR.",
+    "backgrounds": "Preto com textura de ícones.",
+    "lighting": "Luz suave na carne.",
+    "shadows": "Contato sob a tábua.",
+    "gradients": "Só no lockup.",
+    "three_d": "Lockup.",
+    "info_org": "Título + chamada → produto → frase → rodapé."
+   },
+   "automation_compatibility": "Alta.",
+   "technical_evaluation": {
+    "scores_0_10": {
+     "composicao": 8,
+     "hierarquia": 8,
+     "tipografia": 7,
+     "fotografia": 8,
+     "contraste": 9,
+     "legibilidade": 8,
+     "consistencia": 9,
+     "produto_preco": 8,
+     "automacao": 9
+    },
+    "average_applicable": 8.2,
+    "note": "0 = não se aplica. Avaliação visual pela prévia."
+   },
+   "classification": "Profissional",
+   "reusable_original_elements": [
+    "Tábua redonda como base de produto",
+    "Preço por kg ao lado do herói"
+   ],
+   "approval_status": "PENDENTE_DIRETOR_CRIATIVO",
+   "viewed": true,
+   "triage_code": "C27"
+  },
+  {
+   "code": "REF-SUP-009",
+   "name": "Encarte Ofertas Hortifruti Social Media PSD Editável",
+   "platform": "Designi",
+   "original_link": "https://www.designi.com.br/5297c4c8d1de8a06",
+   "designi_id": "11728102",
+   "author": "David Barbosa",
+   "search_category": "Encarte de ofertas",
+   "thumbnail": {
+    "url": "https://img.cdndsgni.com/preview/11728102.jpg",
+    "policy": "Prévia pública com marca d'água do Designi, servida pelo próprio site. Uso apenas para avaliação interna (hotlink); não copiar para a biblioteca nem redistribuir. Termos de uso de miniaturas não verificados."
+   },
+   "format": {
+    "preview_px": [
+     864,
+     1080
+    ],
+    "aspect": "4:5 (retrato feed)",
+    "note": "Dimensão da prévia, não do PSD."
+   },
+   "license": {
+    "designi_label": "Premium",
+    "designi_page_text": "Página informa uso comercial e pessoal, sem atribuição, para quem baixa o arquivo.",
+    "panda_use": "Somente referência de princípios. Nenhum arquivo foi baixado; nenhum elemento será copiado."
+   },
+   "psd_availability": {
+    "file_format": "PSD",
+    "size": "17.86 MB",
+    "premium_only": true,
+    "layer_structure": "Não verificada (exigiria download)."
+   },
+   "segment": "supermercado",
+   "categories": [
+    "Hortifruti",
+    "Encarte de ofertas"
+   ],
+   "analysis": {
+    "composition": "Encarte em grade 4×3 de hortifrúti recortado sobre cards claros, cabeçalho 'Ofertas Horti Fruti' e área 'SUA LOGO'.",
+    "typography": "Título display verde/amarelo; nomes e gramaturas pequenos; preços em caixas verdes.",
+    "products": "12 itens recortados, escala variável.",
+    "price_tags": "Caixa verde com R$ e centavos sobrescritos, sobreposta ao produto.",
+    "seals": "Nenhum além do título.",
+    "icons": "WhatsApp no rodapé.",
+    "backgrounds": "Verde/amarelo com card claro central.",
+    "lighting": "Recortes com luz uniforme.",
+    "shadows": "Leves.",
+    "gradients": "Sutil no fundo.",
+    "three_d": "Não.",
+    "info_org": "Cabeçalho → grade → rodapé."
+   },
+   "automation_compatibility": "Muito alta (grade com 12 slots), mas densidade alta reduz legibilidade no mobile.",
+   "technical_evaluation": {
+    "scores_0_10": {
+     "composicao": 7,
+     "hierarquia": 7,
+     "tipografia": 7,
+     "fotografia": 8,
+     "contraste": 8,
+     "legibilidade": 6,
+     "consistencia": 9,
+     "produto_preco": 8,
+     "automacao": 10
+    },
+    "average_applicable": 7.8,
+    "note": "0 = não se aplica. Avaliação visual pela prévia."
+   },
+   "classification": "Profissional",
+   "reusable_original_elements": [
+    "Etiqueta verde sobreposta ao recorte",
+    "Card claro central sobre fundo de categoria"
+   ],
+   "approval_status": "PENDENTE_DIRETOR_CRIATIVO",
+   "viewed": true,
+   "triage_code": "C0"
+  },
+  {
+   "code": "REF-SUP-010",
+   "name": "Leve Mais Pague Menos Hortifruti Mais Frutas Social Media PSD Editável",
+   "platform": "Designi",
+   "original_link": "https://www.designi.com.br/6a54c78b7bfe6cf8",
+   "designi_id": "13292753",
+   "author": null,
+   "search_category": "Hortifruti",
+   "thumbnail": {
+    "url": "https://img.cdndsgni.com/preview/13292753.jpg",
+    "policy": "Prévia pública com marca d'água do Designi, servida pelo próprio site. Uso apenas para avaliação interna (hotlink); não copiar para a biblioteca nem redistribuir. Termos de uso de miniaturas não verificados."
+   },
+   "format": {
+    "preview_px": [
+     864,
+     1080
+    ],
+    "aspect": "4:5 (retrato feed)",
+    "note": "Dimensão da prévia, não do PSD."
+   },
+   "license": {
+    "designi_label": "Premium",
+    "designi_page_text": "Página informa uso comercial e pessoal, sem atribuição, para quem baixa o arquivo.",
+    "panda_use": "Somente referência de princípios. Nenhum arquivo foi baixado; nenhum elemento será copiado."
+   },
+   "psd_availability": {
+    "file_format": "PSD",
+    "size": "32.65 MB",
+    "premium_only": false,
+    "layer_structure": "Não verificada (exigiria download)."
+   },
+   "segment": "supermercado",
+   "categories": [
+    "Hortifruti"
+   ],
+   "analysis": {
+    "composition": "Caixotes de frutas reais na metade inferior ocupando toda a largura; título 3D 'LEVE MAIS PAGUE MENOS' à direita; texto e logo à esquerda sobre creme.",
+    "typography": "Título 3D amarelo/branco; texto de apoio laranja em caixa alta.",
+    "products": "Mix de caixotes (melancia, banana, tomate, ameixa).",
+    "price_tags": "Sem preço.",
+    "seals": "Título 3D tipo selo.",
+    "icons": "Formas de pagamento.",
+    "backgrounds": "Creme/amarelo claro.",
+    "lighting": "Luz natural difusa; cores fiéis.",
+    "shadows": "Naturais.",
+    "gradients": "No título.",
+    "three_d": "Título.",
+    "info_org": "Logo/contatos → título → produtos."
+   },
+   "automation_compatibility": "Média: sem campos de preço; peça institucional de categoria.",
+   "technical_evaluation": {
+    "scores_0_10": {
+     "composicao": 8,
+     "hierarquia": 7,
+     "tipografia": 6,
+     "fotografia": 9,
+     "contraste": 7,
+     "legibilidade": 7,
+     "consistencia": 8,
+     "produto_preco": 0,
+     "automacao": 6
+    },
+    "average_applicable": 7.2,
+    "note": "0 = não se aplica. Avaliação visual pela prévia."
+   },
+   "classification": "Profissional",
+   "reusable_original_elements": [
+    "Base de caixotes em sangria inferior",
+    "Fundo creme quente"
+   ],
+   "approval_status": "PENDENTE_DIRETOR_CRIATIVO",
+   "viewed": true,
+   "triage_code": "C5"
+  },
+  {
+   "code": "REF-SUP-011",
+   "name": "Carnes Selecionadas Açougue Social Media PSD Editável",
+   "platform": "Designi",
+   "original_link": "https://www.designi.com.br/e5007fb0f978d0cc",
+   "designi_id": "11132963",
+   "author": null,
+   "search_category": "Açougue",
+   "thumbnail": {
+    "url": "https://img.cdndsgni.com/preview/11132963.jpg",
+    "policy": "Prévia pública com marca d'água do Designi, servida pelo próprio site. Uso apenas para avaliação interna (hotlink); não copiar para a biblioteca nem redistribuir. Termos de uso de miniaturas não verificados."
+   },
+   "format": {
+    "preview_px": [
+     1080,
+     1080
+    ],
+    "aspect": "1:1 (quadrado)",
+    "note": "Dimensão da prévia, não do PSD."
+   },
+   "license": {
+    "designi_label": "Premium",
+    "designi_page_text": "Página informa uso comercial e pessoal, sem atribuição, para quem baixa o arquivo.",
+    "panda_use": "Somente referência de princípios. Nenhum arquivo foi baixado; nenhum elemento será copiado."
+   },
+   "psd_availability": {
+    "file_format": "PSD",
+    "size": "53.50 MB",
+    "premium_only": false,
+    "layer_structure": "Não verificada (exigiria download)."
+   },
+   "segment": "supermercado",
+   "categories": [
+    "Açougue",
+    "Campanhas institucionais"
+   ],
+   "analysis": {
+    "composition": "Fundo preto, mão com faca e corte tipo tomahawk em luz lateral à direita; coluna esquerda com monograma e serifada fina.",
+    "typography": "Serifada clara em caixa alta fina (posicionamento premium); corpo muito pequeno.",
+    "products": "1 corte em contexto de preparo.",
+    "price_tags": "Sem preço.",
+    "seals": "Estrelas douradas decorativas (dispensáveis).",
+    "icons": "Contatos no rodapé.",
+    "backgrounds": "Preto.",
+    "lighting": "Low-key, lateral, cinematográfica.",
+    "shadows": "Profundas.",
+    "gradients": "Não.",
+    "three_d": "Estrelas 3D.",
+    "info_org": "Monograma → título → texto → contatos."
+   },
+   "automation_compatibility": "Média: corpo pequeno demais para mobile; exige ajuste de escala.",
+   "technical_evaluation": {
+    "scores_0_10": {
+     "composicao": 8,
+     "hierarquia": 7,
+     "tipografia": 8,
+     "fotografia": 9,
+     "contraste": 8,
+     "legibilidade": 5,
+     "consistencia": 8,
+     "produto_preco": 0,
+     "automacao": 7
+    },
+    "average_applicable": 7.5,
+    "note": "0 = não se aplica. Avaliação visual pela prévia."
+   },
+   "classification": "Profissional",
+   "reusable_original_elements": [
+    "Direção low-key para cortes premium",
+    "Coluna serifada fina"
+   ],
+   "approval_status": "PENDENTE_DIRETOR_CRIATIVO",
+   "viewed": true,
+   "triage_code": "C11"
+  },
+  {
+   "code": "REF-SUP-012",
+   "name": "Fecha Mês Novembro Supermercado Todos os Produtos Estão com Preços Imperdíveis Social Media PSD Editável",
+   "platform": "Designi",
+   "original_link": "https://www.designi.com.br/4f1b8daf8c8d1940",
+   "designi_id": "13582721",
+   "author": null,
+   "search_category": "Fechamento de mês",
+   "thumbnail": {
+    "url": "https://img.cdndsgni.com/preview/13582721.jpg",
+    "policy": "Prévia pública com marca d'água do Designi, servida pelo próprio site. Uso apenas para avaliação interna (hotlink); não copiar para a biblioteca nem redistribuir. Termos de uso de miniaturas não verificados."
+   },
+   "format": {
+    "preview_px": [
+     1080,
+     1080
+    ],
+    "aspect": "1:1 (quadrado)",
+    "note": "Dimensão da prévia, não do PSD."
+   },
+   "license": {
+    "designi_label": "Premium",
+    "designi_page_text": "Página informa uso comercial e pessoal, sem atribuição, para quem baixa o arquivo.",
+    "panda_use": "Somente referência de princípios. Nenhum arquivo foi baixado; nenhum elemento será copiado."
+   },
+   "psd_availability": {
+    "file_format": "PSD",
+    "size": "133.30 MB",
+    "premium_only": false,
+    "layer_structure": "Não verificada (exigiria download)."
+   },
+   "segment": "supermercado",
+   "categories": [
+    "Fechamento de mês",
+    "Campanhas institucionais"
+   ],
+   "analysis": {
+    "composition": "Split diagonal: título 'FECHA MÊS' 3D sobre preto à esquerda; atendente sorridente apontando sobre amarelo à direita; CTA 'Economize já' na base.",
+    "typography": "Título 3D dourado; texto de apoio em sans branca com destaque.",
+    "products": "Sem produto; personagem humano como condutor do olhar.",
+    "price_tags": "Sem preço.",
+    "seals": "Selo 3D 'Fecha mês' com mês variável (NOVEMBRO).",
+    "icons": "Seta no CTA; contatos.",
+    "backgrounds": "Preto + amarelo em diagonal.",
+    "lighting": "Estúdio, rosto bem iluminado.",
+    "shadows": "Suaves.",
+    "gradients": "No selo.",
+    "three_d": "Selo.",
+    "info_org": "Título → personagem → texto → CTA → rodapé."
+   },
+   "automation_compatibility": "Alta: mês como campo de texto; foto de pessoa exige autorização de imagem.",
+   "technical_evaluation": {
+    "scores_0_10": {
+     "composicao": 8,
+     "hierarquia": 8,
+     "tipografia": 7,
+     "fotografia": 8,
+     "contraste": 9,
+     "legibilidade": 8,
+     "consistencia": 8,
+     "produto_preco": 0,
+     "automacao": 8
+    },
+    "average_applicable": 8,
+    "note": "0 = não se aplica. Avaliação visual pela prévia."
+   },
+   "classification": "Profissional",
+   "reusable_original_elements": [
+    "Gesto de apontar como condutor para o CTA",
+    "Campo 'mês' no selo de fechamento"
+   ],
+   "approval_status": "PENDENTE_DIRETOR_CRIATIVO",
+   "viewed": true,
+   "triage_code": "C17"
+  },
+  {
+   "code": "REF-SUP-013",
+   "name": "Oferta Relâmpago Pega esse Desconto Antes que Suma na Avenida Social Media PSD Editável",
+   "platform": "Designi",
+   "original_link": "https://www.designi.com.br/ce8be90b3b21707f",
+   "designi_id": "13230110",
+   "author": null,
+   "search_category": "Oferta relâmpago",
+   "thumbnail": {
+    "url": "https://img.cdndsgni.com/preview/13230110.jpg",
+    "policy": "Prévia pública com marca d'água do Designi, servida pelo próprio site. Uso apenas para avaliação interna (hotlink); não copiar para a biblioteca nem redistribuir. Termos de uso de miniaturas não verificados."
+   },
+   "format": {
+    "preview_px": [
+     1080,
+     1080
+    ],
+    "aspect": "1:1 (quadrado)",
+    "note": "Dimensão da prévia, não do PSD."
+   },
+   "license": {
+    "designi_label": "Premium",
+    "designi_page_text": "Página informa uso comercial e pessoal, sem atribuição, para quem baixa o arquivo.",
+    "panda_use": "Somente referência de princípios. Nenhum arquivo foi baixado; nenhum elemento será copiado."
+   },
+   "psd_availability": {
+    "file_format": "PSD",
+    "size": "54.67 MB",
+    "premium_only": true,
+    "layer_structure": "Não verificada (exigiria download)."
+   },
+   "segment": "supermercado",
+   "categories": [
+    "Oferta relâmpago"
+   ],
+   "analysis": {
+    "composition": "Título em 2 linhas no topo; card laranja com texto à esquerda e produto (linguiça embalada) à direita com selo '30% OFF'.",
+    "typography": "Display condensada branca/laranja com contorno sutil.",
+    "products": "1 produto em card.",
+    "price_tags": "Selo circular de porcentagem (sem preço absoluto visível).",
+    "seals": "Selo '30% OFF' circular.",
+    "icons": "Seta no CTA.",
+    "backgrounds": "Verde com confetes (excesso).",
+    "lighting": "Plana.",
+    "shadows": "Leves.",
+    "gradients": "Fundo.",
+    "three_d": "Não.",
+    "info_org": "Título → card de oferta → rodapé."
+   },
+   "automation_compatibility": "Alta. Ressalva: confetes e fundo texturizado devem ser removidos na versão própria.",
+   "technical_evaluation": {
+    "scores_0_10": {
+     "composicao": 7,
+     "hierarquia": 7,
+     "tipografia": 7,
+     "fotografia": 7,
+     "contraste": 7,
+     "legibilidade": 7,
+     "consistencia": 7,
+     "produto_preco": 6,
+     "automacao": 8
+    },
+    "average_applicable": 7,
+    "note": "0 = não se aplica. Avaliação visual pela prévia."
+   },
+   "classification": "Profissional",
+   "reusable_original_elements": [
+    "Card de oferta com produto + texto",
+    "Selo circular de %"
+   ],
+   "approval_status": "PENDENTE_DIRETOR_CRIATIVO",
+   "viewed": true,
+   "triage_code": "C15"
+  },
+  {
+   "code": "REF-SUP-014",
+   "name": "Black Friday Supermercado Já Sabe Onde Economizar Social Media PSD Editável",
+   "platform": "Designi",
+   "original_link": "https://www.designi.com.br/53f0e40d88c95cc9",
+   "designi_id": "13506686",
+   "author": null,
+   "search_category": "Black Friday",
+   "thumbnail": {
+    "url": "https://img.cdndsgni.com/preview/13506686.jpg",
+    "policy": "Prévia pública com marca d'água do Designi, servida pelo próprio site. Uso apenas para avaliação interna (hotlink); não copiar para a biblioteca nem redistribuir. Termos de uso de miniaturas não verificados."
+   },
+   "format": {
+    "preview_px": [
+     810,
+     1080
+    ],
+    "aspect": "3:4 (retrato)",
+    "note": "Dimensão da prévia, não do PSD."
+   },
+   "license": {
+    "designi_label": "Premium",
+    "designi_page_text": "Página informa uso comercial e pessoal, sem atribuição, para quem baixa o arquivo.",
+    "panda_use": "Somente referência de princípios. Nenhum arquivo foi baixado; nenhum elemento será copiado."
+   },
+   "psd_availability": {
+    "file_format": "PSD",
+    "size": "86.12 MB",
+    "premium_only": false,
+    "layer_structure": "Não verificada (exigiria download)."
+   },
+   "segment": "supermercado",
+   "categories": [
+    "Campanhas institucionais"
+   ],
+   "analysis": {
+    "composition": "Pino de localização 3D laranja no topo; pergunta-título central; caixa de endereço com ícone; horário de funcionamento; rodapé padrão.",
+    "typography": "Sans bold branca e laranja; hierarquia clara de 3 níveis.",
+    "products": "Nenhum.",
+    "price_tags": "Sem preço.",
+    "seals": "Pino 3D.",
+    "icons": "Localização, relógio, contato.",
+    "backgrounds": "Preto com textura de ícones.",
+    "lighting": "Plana.",
+    "shadows": "No pino.",
+    "gradients": "Não.",
+    "three_d": "Pino.",
+    "info_org": "Ícone → pergunta → endereço → horário → rodapé."
+   },
+   "automation_compatibility": "Muito alta: peça 100% de dados (endereço, horário).",
+   "technical_evaluation": {
+    "scores_0_10": {
+     "composicao": 8,
+     "hierarquia": 9,
+     "tipografia": 8,
+     "fotografia": 0,
+     "contraste": 9,
+     "legibilidade": 9,
+     "consistencia": 9,
+     "produto_preco": 0,
+     "automacao": 10
+    },
+    "average_applicable": 8.9,
+    "note": "0 = não se aplica. Avaliação visual pela prévia."
+   },
+   "classification": "Profissional",
+   "reusable_original_elements": [
+    "Template institucional 'onde estamos'",
+    "Caixa de endereço com ícone"
+   ],
+   "approval_status": "PENDENTE_DIRETOR_CRIATIVO",
+   "viewed": true,
+   "triage_code": "C28"
+  },
+  {
+   "code": "REF-SUP-015",
+   "name": "Story Cliente Feliz Dia do Cliente 15 de Setembro Carrinho PSD Editável",
+   "platform": "Designi",
+   "original_link": "https://www.designi.com.br/73b4b70cc6726ca8",
+   "designi_id": "13918938",
+   "author": null,
+   "search_category": "Stories promocionais",
+   "thumbnail": {
+    "url": "https://img.cdndsgni.com/preview/13918938.jpg",
+    "policy": "Prévia pública com marca d'água do Designi, servida pelo próprio site. Uso apenas para avaliação interna (hotlink); não copiar para a biblioteca nem redistribuir. Termos de uso de miniaturas não verificados."
+   },
+   "format": {
+    "preview_px": [
+     844,
+     1500
+    ],
+    "aspect": "9:16 (story)",
+    "note": "Dimensão da prévia, não do PSD."
+   },
+   "license": {
+    "designi_label": "Premium",
+    "designi_page_text": "Página informa uso comercial e pessoal, sem atribuição, para quem baixa o arquivo.",
+    "panda_use": "Somente referência de princípios. Nenhum arquivo foi baixado; nenhum elemento será copiado."
+   },
+   "psd_availability": {
+    "file_format": "PSD",
+    "size": "36.85 MB",
+    "premium_only": true,
+    "layer_structure": "Não verificada (exigiria download)."
+   },
+   "segment": "supermercado",
+   "categories": [
+    "Stories promocionais",
+    "Campanhas institucionais"
+   ],
+   "analysis": {
+    "composition": "Story vertical: título em 2 linhas no terço superior, carrinho de compras cheio centralizado, faixa diagonal com data.",
+    "typography": "Sans condensada: 'FELIZ DIA DO' pequeno, 'CLIENTE' grande em vermelho.",
+    "products": "Carrinho cheio como símbolo (sem produtos individuais).",
+    "price_tags": "Sem preço.",
+    "seals": "Faixa diagonal de data.",
+    "icons": "Nenhum.",
+    "backgrounds": "Laranja quente com degradê radial.",
+    "lighting": "Quente, suave.",
+    "shadows": "Sombra de contato do carrinho.",
+    "gradients": "Radial laranja (funcional, monocromático).",
+    "three_d": "Carrinho em render.",
+    "info_org": "Logo → título → objeto → data."
+   },
+   "automation_compatibility": "Alta: data e título como texto.",
+   "technical_evaluation": {
+    "scores_0_10": {
+     "composicao": 8,
+     "hierarquia": 8,
+     "tipografia": 7,
+     "fotografia": 7,
+     "contraste": 7,
+     "legibilidade": 8,
+     "consistencia": 8,
+     "produto_preco": 0,
+     "automacao": 8
+    },
+    "average_applicable": 7.6,
+    "note": "0 = não se aplica. Avaliação visual pela prévia."
+   },
+   "classification": "Profissional",
+   "reusable_original_elements": [
+    "Faixa diagonal de data",
+    "Degradê radial monocromático"
+   ],
+   "approval_status": "PENDENTE_DIRETOR_CRIATIVO",
+   "viewed": true,
+   "triage_code": "C18"
+  }
+ ]
+}
